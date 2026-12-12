@@ -1,0 +1,41 @@
+{
+  "configurations" : [
+    {
+      "id" : "6D39244D-EC33-4560-BF12-CCB60742F5C2",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "environmentVariableEntries" : [
+      {
+        "key" : "TMDB_ACCESS_TOKEN",
+        "value" : "eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkMTYzY2ZmNjdkY2NjYzgyNTUyNzRhNDQ4NmFhZGJkYSIsIm5iZiI6MTc5Njk1MzgzMC4yMTYsInN1YiI6IjZiMWI1NmU2MGM0NGNiYzcyN2Y4YzYwMyIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.oArixY70SNsKwMNK1-0_99f0eAIMVVPL01xhIJnnOsQ"
+      }
+    ],
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:MovieApp.xcodeproj",
+      "identifier" : "24E6D93F30CA6174003F2646",
+      "name" : "MovieApp"
+    }
+  },
+  "testTargets" : [
+    {
+      "target" : {
+        "containerPath" : "container:MovieApp.xcodeproj",
+        "identifier" : "24E6D95530CA6176003F2646",
+        "name" : "MovieAppTests"
+      }
+    },
+    {
+      "target" : {
+        "containerPath" : "container:MovieApp.xcodeproj",
+        "identifier" : "24E6D95F30CA6176003F2646",
+        "name" : "MovieAppUITests"
+      }
+    }
+  ],
+  "version" : 1
+}

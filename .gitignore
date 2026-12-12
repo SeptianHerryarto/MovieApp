@@ -60,3 +60,20 @@ fastlane/report.xml
 fastlane/Preview.html
 fastlane/screenshots/**/*.png
 fastlane/test_output
+
+# Local tests - do not push
+MovieApp/MovieAppTests/
+MovieApp/MovieAppUITests/
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Xcode generated files
+DerivedData/
+build/
+
+# Temporary files
+*.swp
+*.tmp
+
